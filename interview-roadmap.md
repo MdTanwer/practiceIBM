@@ -61,6 +61,8 @@
 - Hibernate internals
 - REST APIs
 
+> **Detailed notes:** See [spring-boot-hibernate-testing-cicd/roadmap.md](./spring-boot-hibernate-testing-cicd/roadmap.md)
+
 ## 4. Quarkus and Reactive Programming
 
 > **Priority:** Critical
@@ -135,6 +137,8 @@
 - Cross-browser testing
 - GitHub Actions and open-source CI workflows (e.g., Quarkus CI validation)
 - Deployment strategies and rollback
+
+> **Detailed notes:** See [spring-boot-hibernate-testing-cicd/roadmap.md](./spring-boot-hibernate-testing-cicd/roadmap.md)
 
 ## 10. Security and Keycloak
 
