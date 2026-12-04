@@ -65,13 +65,17 @@ public class OrderService {
     private final OrderRepository orderRepository;
     private final PaymentGateway paymentGateway;
 
-    // Single constructor: Spring injects automatically without @Autowired
+    // Single constructor (Spring 4.3+): @Autowired is optional
     public OrderService(OrderRepository orderRepository, PaymentGateway paymentGateway) {
         this.orderRepository = orderRepository;
         this.paymentGateway = paymentGateway;
     }
 }
 ```
+
+> **Important:** Since **Spring 4.3**, if a Spring-managed bean class has **only one constructor**, `@Autowired` is not required—Spring automatically uses it for dependency injection (which also pairs cleanly with Lombok's `@RequiredArgsConstructor`).
+> - **Multiple constructors:** You **must** annotate the target constructor with `@Autowired` so Spring knows which one to invoke; otherwise Spring falls back to a no-arg constructor (if present) or fails at startup.
+> - **JUnit 5 test classes:** Constructor injection in Spring tests is *not* implicit by default—you still need `@Autowired` on the test constructor unless `@TestConstructor(autowireMode = AutowireMode.ALL)` (or `spring.test.constructor.autowire.mode=all`) is configured.
 
 #### 2. Resolving Multiple Beans of the Same Type
 

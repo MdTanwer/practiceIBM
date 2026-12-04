@@ -26,8 +26,9 @@ This folder covers two major tracks from [interview-roadmap.md](../interview-roa
 | 07 | [07-Integration-API-and-Contract-Testing.md](./07-Integration-API-and-Contract-Testing.md) | Spring Boot test slices, context caching, `@MockitoBean` & `MockMvcTester` (Spring Boot 3.4+), WireMock, Testcontainers (`@ServiceConnection`, PostgreSQL/Kafka/RabbitMQ/Redis/Keycloak, Flyway, `@Sql`), REST Assured (auth, RBAC, schemas), concurrency/regression tests, cross-browser & contract testing |
 | 08 | [08-CICD-GitHub-Actions-Deployment-and-Rollback.md](./08-CICD-GitHub-Actions-Deployment-and-Rollback.md) | CI/CD pipeline stages, GitHub Actions (caching, matrix, reusable workflows, OIDC to AWS, flaky test quarantine), GitOps runtime secrets (ESO/Sealed Secrets), immutable SHA tags vs `:latest`, semantic health vs readiness, Rolling/Blue-Green/Canary (Argo Rollouts), Expand-and-Contract DB migrations, rollback strategies |
 
-### Part C — Real-World Scenarios & Interview Q&A
+### Part C — Real-World Scenarios, Live Coding & Interview Q&A
 
 | # | File | Topics Covered |
 | --- | --- | --- |
 | 09 | [09-Real-World-Scenarios-and-Interview-QA.md](./09-Real-World-Scenarios-and-Interview-QA.md) | Production troubleshooting scenarios, tricky Spring/Hibernate/CI/CD interview questions, and resume-aligned architecture walkthroughs |
+| 10 | [10-Live-Coding-Challenges-Easy-to-Complex.md](./10-Live-Coding-Challenges-Easy-to-Complex.md) | Master Topic List + 10 progressive 4+ YOE live coding challenges (Easy → Complex): Strategy + Spring DI, `@ConfigurationProperties` & Conditional Auto-Config + `ObjectProvider`, REST + Custom Validation + MDC Filter + `ProblemDetail`, Spring AOP & `@Async`, Spring Security 6+ RBAC & IDOR, JPA N+1 + Two-Query Pagination + `@SoftDelete`, `RestClient` + Timeouts + WireMock, `@Transactional` + `REQUIRES_NEW` + `AFTER_COMMIT`, Flash-Sale Concurrency + Locking + Idempotency, Transactional Outbox (`SKIP LOCKED`) + Token Bucket Rate Limiter — each with complete tests |

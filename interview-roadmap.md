@@ -101,6 +101,8 @@
 - Ordering and idempotency
 - Kafka vs RabbitMQ trade-offs
 
+> **Detailed notes:** See [kafka-and-rabbitmq/roadmap.md](./kafka-and-rabbitmq/roadmap.md)
+
 ## 7. Databases and Redis
 
 > **Priority:** High
